@@ -10,7 +10,7 @@ import { Button } from './components/Button';
 const COURSE_MODULES: Module[] = [
   {
     id: 'm1',
-    title: 'Introduzione & Basi',
+    title: 'Primi Passi',
     lessons: [
       {
         id: 'l1-1',
@@ -44,6 +44,22 @@ const COURSE_MODULES: Module[] = [
             <p>A sinistra trovi i tuoi progetti recenti, i brand kit (per i colori aziendali) e le cartelle condivise con il tuo team.</p>
             <h3>Il pulsante "Crea un progetto"</h3>
             <p>In alto a destra, il pulsante viola è il tuo punto di partenza per creare un foglio bianco di dimensioni personalizzate o standard.</p>
+          </>
+        )
+      },
+      {
+        id: 'l1-3',
+        title: 'Impostazioni e brand kit',
+        duration: '6 min',
+        content: (
+          <>
+            <p>Prima di progettare, imposta le basi del tuo brand: colori, loghi e font preferiti.</p>
+            <ul className="space-y-2">
+              <li><strong>Account e Ruoli:</strong> dalla voce <em>Impostazioni</em> puoi invitare collaboratori e definire permessi.</li>
+              <li><strong>Brand Kit:</strong> carica il tuo logo, salva una palette colori e imposta i font predefiniti per titoli, sottotitoli e corpo.</li>
+              <li><strong>Cartelle:</strong> crea cartelle per progetto o cliente per tenere ordinati i materiali.</li>
+            </ul>
+            <p>Con questi elementi pronti, i template si adatteranno automaticamente al tuo stile e risparmierai tempo ad ogni nuovo progetto.</p>
           </>
         )
       }
@@ -80,15 +96,69 @@ const COURSE_MODULES: Module[] = [
             <p>Seleziona un testo e clicca su <strong>Effetti</strong> nella barra in alto. Puoi aggiungere ombre, neon, o curvare il testo con un click.</p>
           </>
         )
+      },
+      {
+        id: 'l2-3',
+        title: 'Layout pronti e pagine multiple',
+        duration: '9 min',
+        content: (
+          <>
+            <p>I modelli ti aiutano a partire in pochi minuti. Duplica le pagine per creare caroselli, presentazioni o brochure complete.</p>
+            <ul className="space-y-2">
+              <li><strong>Layout suggeriti:</strong> quando selezioni un elemento, Canva propone combinazioni di font e colori già in armonia.</li>
+              <li><strong>Guide e allineamento:</strong> attiva le guide per posizionare elementi con precisione e mantenere coerenza visiva.</li>
+              <li><strong>Pagine multiple:</strong> usa <em>Duplica pagina</em> per mantenere struttura e stile tra diapositive, cambiando solo i contenuti.</li>
+            </ul>
+          </>
+        )
       }
     ]
   },
   {
     id: 'm3',
-    title: 'Strumenti Avanzati & AI',
+    title: 'Collaborazione e Pubblicazione',
     lessons: [
       {
         id: 'l3-1',
+        title: 'Commenti e condivisione',
+        duration: '6 min',
+        content: (
+          <>
+            <p>Canva è pensato per lavorare in team. Invita colleghi o clienti e raccogli feedback direttamente sul progetto.</p>
+            <ul className="space-y-2">
+              <li><strong>Condivisione con link:</strong> scegli se abilitare solo la visualizzazione o la modifica.</li>
+              <li><strong>Commenti puntuali:</strong> seleziona un punto della tela e premi <kbd>C</kbd> per lasciare un commento preciso.</li>
+              <li><strong>Versioni:</strong> dal menu File puoi duplicare versioni di sicurezza prima di modifiche sostanziali.</li>
+            </ul>
+          </>
+        )
+      },
+      {
+        id: 'l3-2',
+        title: 'Esportazione e pubblicazione',
+        duration: '5 min',
+        content: (
+          <>
+            <p>Hai finito il design? È ora di condividerlo col mondo.</p>
+            <h3 className="flex items-center gap-2 text-indigo-700"><Share size={22}/> Scaricare</h3>
+            <p>Clicca su <strong>Condividi</strong> in alto a destra, poi su <strong>Scarica</strong>. Scegli il formato giusto:</p>
+            <ul className="space-y-1 mt-2">
+               <li><strong>PNG/JPG:</strong> Per immagini digitali e social media.</li>
+               <li><strong>PDF Stampa:</strong> Per documenti da stampare in alta qualità (biglietti da visita, volantini).</li>
+               <li><strong>MP4/GIF:</strong> Se hai usato video o animazioni nel tuo design.</li>
+            </ul>
+            <p className="mt-3">Per i social, puoi anche pubblicare direttamente collegando i tuoi account, programmando giorno e ora.</p>
+          </>
+        )
+      }
+    ]
+  },
+  {
+    id: 'm4',
+    title: 'Strumenti Avanzati & AI',
+    lessons: [
+      {
+        id: 'l4-1',
         title: 'Magic Studio: Introduzione',
         duration: '6 min',
         content: (
@@ -111,19 +181,18 @@ const COURSE_MODULES: Module[] = [
         )
       },
        {
-        id: 'l3-2',
-        title: 'Esportazione',
-        duration: '3 min',
+        id: 'l4-2',
+        title: 'Workflow super veloce',
+        duration: '4 min',
         content: (
           <>
-            <p>Hai finito il design? È ora di condividerlo col mondo.</p>
-            <h3 className="flex items-center gap-2 text-indigo-700"><Share size={22}/> Scaricare</h3>
-            <p>Clicca su <strong>Condividi</strong> in alto a destra, poi su <strong>Scarica</strong>. Scegli il formato giusto:</p>
-            <ul className="space-y-1 mt-2">
-               <li><strong>PNG/JPG:</strong> Per immagini digitali e social media.</li>
-               <li><strong>PDF Stampa:</strong> Per documenti da stampare in alta qualità (biglietti da visita, volantini).</li>
-               <li><strong>MP4:</strong> Se hai usato video o animazioni nel tuo design.</li>
+            <p>Combina le funzionalità intelligenti per creare grafiche in minuti.</p>
+            <ul className="space-y-2">
+              <li><strong>Rileva sfondo e rimozione:</strong> usa <em>Rimuovi sfondo</em> sulle immagini di prodotto per ottenere ritagli puliti.</li>
+              <li><strong>Traduzioni rapide:</strong> duplica la pagina e usa <em>Traduci</em> per ottenere versioni multilingua coordinate.</li>
+              <li><strong>Ridimensiona Magico:</strong> con <em>Ridimensiona</em> puoi adattare lo stesso design a formati diversi (post quadrato, story, copertina) senza ricominciare.</li>
             </ul>
+            <p>Prova ad applicare almeno una di queste funzioni al tuo progetto di prova: vedrai quanto tempo puoi recuperare.</p>
           </>
         )
       }
